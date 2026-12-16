@@ -6,9 +6,9 @@ class AgentLauncher < Formula
   # Private repo: Homebrew clones over SSH with your own key.
   url "git@github.com:bryanculver/agent-launcher.git",
       using:    :git,
-      tag:      "v0.1.1",
-      revision: "77fe41fe9a1a6a2ea7725c03c9bc9c90e002efc3484ff529eb35cf2d88d4fa3c"
-  version "0.1.1"
+      tag:      "v0.1.2",
+      revision: "9c974f5ba42979f05395ff456ee541075b156712de8a356b646948b8b0aa548b"
+  version "0.1.2"
 
   depends_on :macos
   depends_on "tmux"
