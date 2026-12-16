@@ -6,9 +6,9 @@ class AgentLauncher < Formula
   # Private repo: Homebrew clones over SSH with your own key.
   url "git@github.com:bryanculver/agent-launcher.git",
       using:    :git,
-      tag:      "v0.1.0",
-      revision: "cc61f9d703d89801487ce918d1af5e376650f067c78e888c2277e08151f955bd"
-  version "0.1.0"
+      tag:      "v0.1.1",
+      revision: "77fe41fe9a1a6a2ea7725c03c9bc9c90e002efc3484ff529eb35cf2d88d4fa3c"
+  version "0.1.1"
 
   depends_on :macos
   depends_on "tmux"
@@ -16,7 +16,7 @@ class AgentLauncher < Formula
   def install
     libexec.install Dir["bin/*"]
     bin.install_symlink libexec/"agent-launcher"
-    pkgshare.install "dist/agent-launcher.rayext"
+    pkgshare.install "raycast"
   end
 
   def caveats
@@ -24,7 +24,7 @@ class AgentLauncher < Formula
       Write a config (if you have none) and check dependencies:
         agent-launcher setup
 
-      Install or update the Raycast extension:
+      Install or update the Raycast extension (needs npm; run again after upgrades):
         agent-launcher extension
     EOS
   end
